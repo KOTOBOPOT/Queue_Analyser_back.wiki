@@ -5,3 +5,4 @@
 
 ## Для разработки
 1. [Используемый сode-style](https://github.com/KOTOBOPOT/Queue_Analyser_back/wiki/Code-style)
+2. [Порядок работы в GitHub](https://github.com/KOTOBOPOT/Queue_Analyser_back/wiki/Порядок-внесения-изменений-в-проект)
