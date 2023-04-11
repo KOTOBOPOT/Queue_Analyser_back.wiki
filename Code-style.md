@@ -1,2 +1,2 @@
 # Code-style проекта
-Для 
+https://google.github.io/styleguide/cppguide.html
